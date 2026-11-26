@@ -119,6 +119,11 @@ h2{font-size:clamp(1.6rem,3.2vw,2.2rem);letter-spacing:-.025em;margin-bottom:28p
 .answer{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-height:180px;font-size:1rem}
 .answer .ph{color:var(--muted)}
 .answer p{color:var(--text)}
+.pubs{list-style:none;display:flex;flex-direction:column;gap:12px}
+.pubs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.pubs a{color:var(--text);font-size:.95rem}
+.pubs a:hover{color:var(--accent)}
+.pubs li>span{display:block;color:var(--muted);font-size:.85rem;margin-top:4px}
 /* misc */
 .pub{font-size:.98rem;color:var(--muted)}
 .pub i{color:var(--text)}
@@ -391,6 +396,8 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <div class="card"><h3><span lang="en">Languages &amp; backend</span><span lang="es">Lenguajes y backend</span></h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Go</span><span class="chip">Bash</span><span class="chip">Django</span><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">SQL</span><span class="chip">Elasticsearch</span></div></div>
       <div class="card"><h3>DevOps &amp; cloud</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">AWS</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Linux</span><span class="chip">Git</span></div></div>
       <div class="card"><h3><span lang="en">Networking &amp; telecom</span><span lang="es">Redes y telecomunicaciones</span></h3><div class="chips"><span class="chip">TCP/IP</span><span class="chip">WAN</span><span class="chip">NOC</span><span class="chip">Netmiko</span><span class="chip">NAPALM</span><span class="chip">RF</span><span class="chip"><span lang="en">Fiber optics / OTDR</span><span lang="es">Fibra óptica / OTDR</span></span></div></div>
+      <div class="card"><h3><span lang="en">Infrastructure &amp; security</span><span lang="es">Infraestructura y seguridad</span></h3><div class="chips"><span class="chip">LAN/WAN design</span><span class="chip">VPN</span><span class="chip">Firewalls</span><span class="chip">Hardening</span><span class="chip"><span lang="en">Security audits</span><span lang="es">Auditorías de seguridad</span></span><span class="chip">Backup &amp; DR</span><span class="chip"><span lang="en">Virtualization</span><span lang="es">Virtualización</span></span><span class="chip">IP CCTV</span></div></div>
+      <div class="card"><h3><span lang="en">Embedded &amp; IoT</span><span lang="es">Embebidos e IoT</span></h3><div class="chips"><span class="chip"><span lang="en">Digital electronics</span><span lang="es">Electrónica digital</span></span><span class="chip">SPI</span><span class="chip">Wi-Fi nodes</span><span class="chip">C/C++</span><span class="chip"><span lang="en">RF measurements</span><span lang="es">Mediciones de RF</span></span></div></div>
       <div class="card"><h3><span lang="en">Ways of working</span><span lang="es">Forma de trabajo</span></h3><div class="chips"><span class="chip">Scrum (SFC)</span><span class="chip">Jira</span><span class="chip"><span lang="en">Risk-based testing</span><span lang="es">Testing basado en riesgo</span></span><span class="chip"><span lang="en">Mentoring</span><span lang="es">Mentoría</span></span><span class="chip"><span lang="en">Technical writing</span><span lang="es">Documentación técnica</span></span></div></div>
     </div>
   </div>
@@ -410,11 +417,17 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
     </div>
     <div>
       <div class="kicker"><span lang="en">Research</span><span lang="es">Investigación</span></div>
-      <h2><span lang="en">Publication</span><span lang="es">Publicación</span></h2>
-      <div class="card pub">
-        <p><i>Implementación de Técnicas de Aprendizaje Automático para la Detección de Símbolos en Sistemas de Modulación 16QAM</i></p>
-        <p style="margin-top:10px"><span lang="en">Co-author · Machine learning for symbol detection in 16QAM systems.</span><span lang="es">Coautor · Aprendizaje automático para detección de símbolos en 16QAM.</span><br>CACIC 2024, La Plata · <span lang="en">Proceedings</span><span lang="es">Libro de Actas</span>, pp. 1108–1117</p>
-      </div>
+      <h2><span lang="en">Research &amp; publications</span><span lang="es">Investigación y publicaciones</span></h2>
+      <ul class="pubs">
+        <li><a href="https://cacic2024.info.unlp.edu.ar/" target="_blank" rel="noopener"><i>Implementación de Técnicas de Aprendizaje Automático para la Detección de Símbolos en Sistemas de Modulación 16QAM</i></a>
+          <span><span lang="en">Co-author · Machine learning for symbol detection in 16QAM · CACIC 2024, La Plata · Proceedings pp. 1108–1117</span><span lang="es">Coautor · Aprendizaje automático para detección de símbolos en 16QAM · CACIC 2024, La Plata · Libro de Actas pp. 1108–1117</span></span></li>
+        <li><a href="https://www.academia.edu/105849212" target="_blank" rel="noopener"><i>Algoritmos de Machine Learning para la Detección de Símbolos en QPSK</i></a>
+          <span><span lang="en">Machine learning for signal detection in QPSK modulation</span><span lang="es">Machine learning para detección de señales en modulación QPSK</span></span></li>
+        <li><a href="https://www.academia.edu/90471798" target="_blank" rel="noopener"><i>Análisis y Aplicación del Proceso de Troubleshooting en Redes y Automatización de Diagnósticos</i></a>
+          <span><span lang="en">Network troubleshooting methodology and automated diagnostics (engineering capstone)</span><span lang="es">Metodología de troubleshooting en redes y diagnóstico automatizado (proyecto final de ingeniería)</span></span></li>
+        <li><a href="https://www.academia.edu/90914812" target="_blank" rel="noopener"><i>Nodo de Comunicación SPI y WiFi</i></a>
+          <span><span lang="en">SPI and Wi-Fi communication node for embedded and IoT systems</span><span lang="es">Nodo de comunicación SPI y Wi-Fi para sistemas embebidos e IoT</span></span></li>
+      </ul>
     </div>
   </div>
 </section>
