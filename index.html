@@ -124,6 +124,13 @@ h2{font-size:clamp(1.6rem,3.2vw,2.2rem);letter-spacing:-.025em;margin-bottom:28p
 .pubs a{color:var(--text);font-size:.95rem}
 .pubs a:hover{color:var(--accent)}
 .pubs li>span{display:block;color:var(--muted);font-size:.85rem;margin-top:4px}
+.subh{font-size:1.1rem;margin:40px 0 16px;color:var(--muted);font-weight:600;letter-spacing:-.01em}
+.lks{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:6px}
+.lks .lk{margin-top:0}
+.private{font-size:.8rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.badge-top{align-self:flex-start;font-size:.75rem;font-weight:700;color:#04131a;background:var(--accent2);border-radius:6px;padding:3px 8px}
+.others{margin-top:28px;font-size:.95rem;color:var(--muted)}
+.muted{color:var(--muted)}
 /* misc */
 .pub{font-size:.98rem;color:var(--muted)}
 .pub i{color:var(--text)}
@@ -270,118 +277,95 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
     <div class="kicker"><span lang="en">Selected work</span><span lang="es">Trabajos seleccionados</span></div>
     <h2><span lang="en">Projects</span><span lang="es">Proyectos</span></h2>
     <div class="grid2">
-
       <article class="proj feat">
-        <img src="assets/img/libro-de-obra-arquitectura.jpg" alt="Libro de Obra Digital">
+        <img src="assets/img/sdet-report.jpg" alt="Playwright test report — 56 passed">
+        <div class="bd">
+          <span class="badge-top">⭐ <span lang="en">Flagship · QA Automation</span><span lang="es">Proyecto principal · QA Automation</span></span>
+          <h3>Playwright SDET Framework</h3>
+          <p lang="en">Production-style automation framework in Playwright + TypeScript against an e-commerce system that lives in the repo: API, JSON-Schema contract, E2E (Page Objects + fixtures) and WCAG accessibility tests. Risk-based strategy, a hand-calculated pricing oracle, BOLA/IDOR and atomicity checks, and a gated CI pipeline (typecheck → smoke → regression → published report). 56 checks, zero flakiness across repeated parallel runs — and it caught real bugs while being built.</p>
+          <p lang="es">Framework de automatización estilo producción con Playwright + TypeScript sobre un e-commerce incluido en el repo: tests de API, contratos con JSON Schema, E2E (Page Objects + fixtures) y accesibilidad WCAG. Estrategia basada en riesgo, oráculo de precios calculado a mano, chequeos BOLA/IDOR y de atomicidad, y pipeline de CI con quality gates (typecheck → smoke → regresión → reporte publicado). 56 verificaciones, cero tests inestables en corridas paralelas repetidas, y detectó bugs reales mientras se construía.</p>
+          <div class="chips"><span class="chip">Playwright</span><span class="chip">TypeScript</span><span class="chip">API testing</span><span class="chip">JSON Schema</span><span class="chip">axe-core</span><span class="chip">GitHub Actions</span></div>
+          <div class="lks"><a class="lk" href="https://github.com/guillermocuenya/playwright-sdet-framework" target="_blank" rel="noopener"><span lang="en">Code on GitHub</span><span lang="es">Código en GitHub</span> →</a><a class="lk" href="https://github.com/guillermocuenya/playwright-sdet-framework/actions" target="_blank" rel="noopener"><span lang='en'>CI runs</span><span lang='es'>Ejecuciones de CI</span> ↗</a></div>
+        </div>
+      </article>
+    </div>
+    <h3 class="subh"><span lang="en">In production</span><span lang="es">En producción</span></h3>
+    <div class="grid2">
+      <article class="proj ">
+        <img src="assets/img/waveacademy.jpg" alt="WaveAcademy" loading="lazy">
+        <div class="bd">
+          <h3>WaveAcademy</h3>
+          <p lang="en">Online academy I designed and run: 64 interactive courses and 9 certificate tracks with verifiable QR certificates, simulators, real Python in the browser, timed university entrance mock exams and an ES/EN/PT interface. Flask backend with automated tests, deployed on Railway with a custom domain.</p>
+          <p lang="es">Academia online que diseñé y opero: 64 cursos interactivos y 9 carreras con certificado verificable por QR, simuladores, Python real en el navegador, simulacros cronometrados de ingreso universitario e interfaz en español, inglés y portugués. Backend en Flask con tests automatizados, desplegado en Railway con dominio propio.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">pytest</span><span class="chip">Railway</span><span class="chip">i18n</span></div>
+          <div class="lks"><a class="lk" href="https://wave-academy.digital/" target="_blank" rel="noopener"><span lang="en">Visit live site</span><span lang="es">Ver sitio en vivo</span> ↗</a><span class="private">🔒 <span lang="en">Private code</span><span lang="es">Código privado</span></span></div>
+        </div>
+      </article>
+      <article class="proj ">
+        <img src="assets/img/ayrton.jpg" alt="Ayrton Neumáticos" loading="lazy">
+        <div class="bd">
+          <h3>Ayrton Neumáticos</h3>
+          <p lang="en">E-commerce for a tire and battery shop that ships nationwide: searchable catalog of 120+ products, size guide, cart that sends the order via WhatsApp, and a self-managed admin panel with two roles. Hardened backend: HMAC-signed tokens, scrypt passwords, lockout after failed attempts, optimistic concurrency and automatic versioned backups.</p>
+          <p lang="es">E-commerce para una casa de neumáticos y baterías con envíos a todo el país: catálogo de más de 120 productos con buscador, guía de medidas, carrito que envía el pedido por WhatsApp y panel autogestionable con dos roles. Backend endurecido: tokens firmados con HMAC, contraseñas con scrypt, bloqueo por intentos fallidos, control de concurrencia y respaldos versionados automáticos.</p>
+          <div class="chips"><span class="chip">Serverless</span><span class="chip">Netlify Functions</span><span class="chip">Auth</span><span class="chip">Security</span></div>
+          <div class="lks"><a class="lk" href="https://ayrton-r4.netlify.app/" target="_blank" rel="noopener"><span lang="en">Visit live site</span><span lang="es">Ver sitio en vivo</span> ↗</a><span class="private">🔒 <span lang="en">Private code</span><span lang="es">Código privado</span></span></div>
+        </div>
+      </article>
+    </div>
+    <h3 class="subh"><span lang="en">Engineering projects</span><span lang="es">Proyectos de ingeniería</span></h3>
+    <div class="grid2">
+      <article class="proj ">
+        <img src="assets/img/libro-de-obra-arquitectura.jpg" alt="Libro de Obra Digital" loading="lazy">
         <div class="bd">
           <h3>Libro de Obra Digital</h3>
-          <p lang="en">Offline-first PWA that digitizes the construction-site logbook: 52 quality checklists / 1,283 inspection items generated from the original Excel, daily log with live weather, auto-scheduled Gantt, budgets and progress certificates with PDF/Excel export. An Architecture × Software Development joint project.</p>
-          <p lang="es">PWA offline que digitaliza el libro de obra: 52 planillas de control / 1.283 ítems generados desde el Excel original, bitácora con clima real, Gantt automático, presupuesto y certificados de avance con exportación a PDF y Excel. Proyecto conjunto de Arquitectura y Desarrollo de Software.</p>
-          <div class="chips"><span class="chip">PWA</span><span class="chip">IndexedDB</span><span class="chip">JavaScript</span><span class="chip">SheetJS</span><span class="chip">Open-Meteo API</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/libro-de-obra-arquitectura" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
+          <p lang="en">Offline-first PWA that digitizes the construction-site logbook: 1,283 inspection items generated from the original Excel, daily log with live weather, auto-scheduled Gantt, budgets and progress certificates with PDF/Excel export.</p>
+          <p lang="es">PWA offline que digitaliza el libro de obra: 1.283 ítems de control generados desde el Excel original, bitácora con clima real, Gantt automático, presupuesto y certificados de avance con exportación a PDF y Excel.</p>
+          <div class="chips"><span class="chip">PWA</span><span class="chip">IndexedDB</span><span class="chip">JavaScript</span><span class="chip">SheetJS</span></div>
+          <div class="lks"><a class="lk" href="https://github.com/guillermocuenya/libro-de-obra-arquitectura" target="_blank" rel="noopener"><span lang="en">Code on GitHub</span><span lang="es">Código en GitHub</span> →</a></div>
         </div>
       </article>
-
-      <article class="proj">
-        <img src="assets/img/netops-academy2026.jpg" alt="NetOps Academy" loading="lazy">
-        <div class="bd">
-          <h3>NetOps Academy</h3>
-          <p lang="en">Hands-on training for networking, CCNA, NOC, support and security: 13 units, Cisco IOS and Linux terminal simulators, a NOC shift simulator, 27 animated simulations and in-browser Python labs.</p>
-          <p lang="es">Capacitación práctica en redes, CCNA, NOC, soporte y seguridad: 13 unidades, simuladores de Cisco IOS y terminal Linux, simulador de turno NOC, 27 simulaciones animadas y labs de Python en el navegador.</p>
-          <div class="chips"><span class="chip">JavaScript</span><span class="chip">Pyodide</span><span class="chip">Networking</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/NetOps-Academy2026" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
-        </div>
-      </article>
-
-      <article class="proj">
+      <article class="proj ">
         <img src="assets/img/gabinete-normal.jpg" alt="Reservas de Gabinete" loading="lazy">
         <div class="bd">
-          <h3><span lang="en">School Resource Booking</span><span lang="es">Reservas de Gabinete</span></h3>
-          <p lang="en">Replaced a Google Form with a role-based booking system: real-time availability, overlap control by resource and quantity, cancellation workflow, lab usage reports and CSV exports.</p>
-          <p lang="es">Reemplazó un Google Form por un sistema de reservas con roles: disponibilidad en tiempo real, control de superposición por recurso y cantidad, cancelaciones con motivo, reportes de sala y exportación CSV.</p>
-          <div class="chips"><span class="chip">Node.js</span><span class="chip">Netlify Functions</span><span class="chip">REST API</span><span class="chip">Auth</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/gabinete-normal" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
+          <h3><span lang="en">Resource Booking System</span><span lang="es">Sistema de reservas</span></h3>
+          <p lang="en">Replaced a Google Form with a role-based booking system for a school: real-time availability, overlap control by resource and quantity, cancellation workflow, usage reports and CSV exports.</p>
+          <p lang="es">Reemplazó un Google Form por un sistema de reservas con roles para una escuela: disponibilidad en tiempo real, control de superposición por recurso y cantidad, cancelaciones con motivo, reportes de uso y exportación CSV.</p>
+          <div class="chips"><span class="chip">Node.js</span><span class="chip">REST API</span><span class="chip">Serverless</span><span class="chip">Auth</span></div>
+          <div class="lks"><a class="lk" href="https://github.com/guillermocuenya/gabinete-normal" target="_blank" rel="noopener"><span lang="en">Code on GitHub</span><span lang="es">Código en GitHub</span> →</a></div>
         </div>
       </article>
-
-      <article class="proj">
-        <img src="assets/img/corcho.jpg" alt="Corcho" loading="lazy">
-        <div class="bd">
-          <h3>Corcho</h3>
-          <p lang="en">Self-hosted Padlet-style collaborative boards: 7 layouts, rich posts (audio, drawing, polls, embeds), moderation and one-click replication across courses — serverless, no external database.</p>
-          <p lang="es">Muros colaborativos tipo Padlet propios: 7 formatos, publicaciones ricas (audio, dibujo, encuestas, embebidos), moderación y réplica entre cursos con un clic, serverless y sin base de datos externa.</p>
-          <div class="chips"><span class="chip">Serverless</span><span class="chip">Netlify Blobs</span><span class="chip">Leaflet</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/corcho" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
-        </div>
-      </article>
-
       <article class="proj">
         <div class="codeimg"><span class="p">$</span> ./scripts/setup_devops.sh
 <span class="o">✔</span> minikube started (driver: docker)
 <span class="o">✔</span> deployment.apps/nginx created
 <span class="o">✔</span> helm install prometheus  -n monitoring
 <span class="o">✔</span> helm install grafana     -n grafana
-<span class="o">✔</span> pvc/grafana                 Bound
-<span class="c"># Grafana    → http://192.168.49.2:3xxxx</span>
-<span class="c"># Prometheus → http://192.168.49.2:3xxxx</span></div>
+<span class="o">✔</span> pvc/grafana                 Bound</div>
         <div class="bd">
           <h3><span lang="en">Kubernetes Monitoring Stack</span><span lang="es">Stack de monitoreo en Kubernetes</span></h3>
-          <p lang="en">DevOps diploma capstone (UNC): Bash automation that provisions Minikube, deploys NGINX and installs Prometheus + Grafana via Helm with persistent storage — plus a full teardown script and troubleshooting runbook.</p>
-          <p lang="es">Proyecto final de la Diplomatura en DevOps (UNC): automatización en Bash que levanta Minikube, despliega NGINX e instala Prometheus + Grafana con Helm y almacenamiento persistente, más script de limpieza y guía de troubleshooting.</p>
+          <p lang="en">DevOps diploma capstone (UNC): Bash automation that provisions Minikube, deploys NGINX and installs Prometheus + Grafana via Helm with persistent storage, plus teardown and a troubleshooting runbook.</p>
+          <p lang="es">Proyecto final de la Diplomatura en DevOps (UNC): automatización en Bash que levanta Minikube, despliega NGINX e instala Prometheus + Grafana con Helm y almacenamiento persistente, más limpieza y guía de troubleshooting.</p>
           <div class="chips"><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Bash</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/PIN-Diplo-DevOps" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
+          <div class="lks"><a class="lk" href="https://github.com/guillermocuenya/PIN-Diplo-DevOps" target="_blank" rel="noopener"><span lang="en">Code on GitHub</span><span lang="es">Código en GitHub</span> →</a></div>
         </div>
       </article>
-
-      <article class="proj">
-        <img src="assets/img/electronica5.jpg" alt="Electrónica General" loading="lazy">
+      <article class="proj ">
+        <img src="assets/img/netops-academy2026.jpg" alt="NetOps Academy" loading="lazy">
         <div class="bd">
-          <h3><span lang="en">Electronics Course Platform</span><span lang="es">Plataforma de Electrónica 5.º</span></h3>
-          <p lang="en">16 topics with circuit simulations, exercises and quizzes; the teacher unlocks content from a protected panel and students see it live.</p>
-          <p lang="es">16 temas con simulaciones de circuitos, ejercicios y autoevaluaciones; el docente habilita contenidos desde un panel protegido y los alumnos los ven al instante.</p>
-          <div class="chips"><span class="chip">JavaScript</span><span class="chip">Serverless</span><span class="chip">KaTeX</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/electronica5" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
+          <h3>NetOps Academy</h3>
+          <p lang="en">Networking, CCNA, NOC and security training with Cisco IOS and Linux terminal simulators, a NOC shift simulator, 27 animated simulations and in-browser Python labs.</p>
+          <p lang="es">Capacitación en redes, CCNA, NOC y seguridad con simuladores de Cisco IOS y terminal Linux, simulador de turno NOC, 27 simulaciones animadas y labs de Python en el navegador.</p>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">Pyodide</span><span class="chip">Networking</span></div>
+          <div class="lks"><a class="lk" href="https://github.com/guillermocuenya/NetOps-Academy2026" target="_blank" rel="noopener"><span lang="en">Code on GitHub</span><span lang="es">Código en GitHub</span> →</a></div>
         </div>
       </article>
-
-      <article class="proj">
-        <img src="assets/img/wavelabfisica.jpg" alt="WaveLab Física" loading="lazy">
-        <div class="bd">
-          <h3>WaveLab Física</h3>
-          <p lang="en">Virtual physics lab with 21 canvas-based simulators (energy, thermodynamics, circuits, fluids, astronomy) and randomized challenges.</p>
-          <p lang="es">Laboratorio virtual de física con 21 simuladores en canvas (energía, termodinámica, circuitos, fluidos, astronomía) y desafíos aleatorios.</p>
-          <div class="chips"><span class="chip">Canvas API</span><span class="chip">JavaScript</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/wavelabfisica" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
-        </div>
-      </article>
-
-      <article class="proj">
-        <img src="assets/img/galaxia.jpg" alt="Galaxia Matemática" loading="lazy">
-        <div class="bd">
-          <h3>Galaxia Matemática</h3>
-          <p lang="en">Gamified math app: interactive simulators, procedurally generated practice with auto-grading, arcade games and printable worksheets.</p>
-          <p lang="es">App de matemática gamificada: simuladores interactivos, práctica generada al azar con corrección automática, juegos y hojas imprimibles.</p>
-          <div class="chips"><span class="chip">JavaScript</span><span class="chip">esbuild</span></div>
-          <a class="lk" href="https://github.com/guillermocuenya/galaxia" target="_blank" rel="noopener"><span lang="en">View on GitHub</span><span lang="es">Ver en GitHub</span> →</a>
-        </div>
-      </article>
-
-      <article class="proj">
-        <div class="codeimg"><span class="c"># automated WAN diagnosis</span>
- [HQ-R1]───────[ISP]───────[BR-R2]
-    │                          │
- <span class="o">ping</span> → <span class="o">traceroute</span> → <span class="o">interface stats</span>
- <span class="p">▶</span> R1 Gi0/1  up/up     errors: 0
- <span class="p">▶</span> R2 Gi0/0  up/down   <span class="o">CRC errors ↑</span>
- <span class="p">▶</span> verdict: physical link fault @ BR-R2</div>
-        <div class="bd">
-          <h3><span lang="en">WAN Troubleshooting Automation</span><span lang="es">Automatización de troubleshooting WAN</span></h3>
-          <p lang="en">Engineering capstone: automated fault diagnosis across different WAN topologies — the networking + automation intersection I keep building on.</p>
-          <p lang="es">Proyecto final de Ingeniería: diagnóstico automático de fallas en distintas topologías WAN, la intersección entre redes y automatización en la que sigo trabajando.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">WAN</span><span class="chip">Network automation</span></div>
-        </div>
-      </article>
-
+    </div>
+    <div class="others">
+      <span class="muted"><span lang="en">More educational apps:</span><span lang="es">Más apps educativas:</span></span>
+      <a href="https://github.com/guillermocuenya/corcho" target="_blank" rel="noopener">Corcho</a> ·
+      <a href="https://github.com/guillermocuenya/electronica5" target="_blank" rel="noopener">Electrónica 5.º</a> ·
+      <a href="https://github.com/guillermocuenya/wavelabfisica" target="_blank" rel="noopener">WaveLab Física</a> ·
+      <a href="https://github.com/guillermocuenya/galaxia" target="_blank" rel="noopener">Galaxia Matemática</a>
     </div>
   </div>
 </section>
